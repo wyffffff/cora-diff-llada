@@ -1,5 +1,7 @@
 # CORA-Diff LLaDA
 
+Our [CORA-Diff paper](https://arxiv.org/abs/2608.11235) has been accepted to **AAAI 2027**.
+
 This is the open-source release folder for CORA-Diff experiments on LLaDA. It
 contains the local CORA-Diff implementation plus the comparison methods
 Prophet, KLASS, and DAPD behind one shared evaluation interface.
